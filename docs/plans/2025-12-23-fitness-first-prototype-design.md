@@ -41,8 +41,23 @@ fitness-first/
 │   │       └── page.tsx     # Recipe detail
 │   ├── grocery/
 │   │   └── page.tsx         # Grocery list
-│   └── profile/
-│       └── page.tsx         # Profile placeholder
+│   ├── profile/
+│   │   └── page.tsx         # Profile placeholder
+│   └── admin/
+│       ├── layout.tsx       # Desktop admin layout (no mobile frame)
+│       ├── page.tsx         # Admin dashboard
+│       ├── recipes/
+│       │   ├── page.tsx     # Recipe list/table
+│       │   └── [id]/
+│       │       └── page.tsx # Recipe add/edit form
+│       ├── workouts/
+│       │   ├── page.tsx     # Workout list/table
+│       │   └── [id]/
+│       │       └── page.tsx # Workout add/edit form
+│       ├── plans/
+│       │   └── page.tsx     # Plan logic controls
+│       └── settings/
+│           └── page.tsx     # Feature gating toggles
 ├── components/
 │   ├── ui/                  # Buttons, cards, inputs, tabs
 │   └── features/            # Onboarding steps, meal cards, etc.
@@ -237,6 +252,51 @@ fitness-first/
 
 Active: orange icon + label
 Inactive: gray
+
+---
+
+## Admin CMS
+
+**Route:** `/admin` (desktop-optimized, separate from mobile viewport)
+
+### Dashboard
+- Overview stats: total recipes, workouts, active content
+- Quick links to manage sections
+
+### Recipe Management
+- **Table view:** name, calories, category, status (draft/published)
+- **Actions:** Edit, Duplicate, Delete
+- **Add/Edit form:**
+  - Name, description, photo upload (mock)
+  - Calories, protein, carbs, fat inputs
+  - Prep time, cook time
+  - Category tags (Breakfast/Lunch/Dinner/Snack)
+  - Diet tags (Plant-based, Dairy-free, etc.)
+  - Ingredients list (add/remove rows)
+  - Instructions (step list)
+  - Subscription tier: Free / Premium
+
+### Workout Management
+- **Table view:** name, duration, difficulty, equipment, status
+- **Add/Edit form:**
+  - Name, description
+  - Duration, difficulty (Easy/Medium/Hard)
+  - Equipment required (multi-select)
+  - Location: Home / Gym / Both
+  - Exercise list (add/remove, sets/reps per exercise)
+  - Subscription tier: Free / Premium
+
+### Plan Logic Controls
+- Configure defaults per goal (Fat Loss, Strength, Glow Up)
+- Calorie-to-meal mapping rules
+- Workout frequency per goal
+- For prototype: display-only config panel
+
+### Feature Gating
+- Toggle what's free vs premium
+- Recipe vault access threshold
+- Meal prep mode access
+- Simple toggle switches for demo
 
 ---
 
