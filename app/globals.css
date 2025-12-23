@@ -1,0 +1,470 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import elegant fonts - Cormorant for script headings, DM Sans for body */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --font-script: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'DM Sans', system-ui, sans-serif;
+
+  /* Warm color palette */
+  --color-cream: #FBF8F4;
+  --color-cream-dark: #F5EFE6;
+  --color-terracotta: #D4956A;
+  --color-terracotta-dark: #C17F54;
+  --color-terracotta-light: #E5B896;
+  --color-burgundy: #8B4D5C;
+  --color-text: #3D3D3D;
+  --color-text-light: #7A7A7A;
+  --color-white: #FFFFFF;
+
+  /* Spacing - scaled down */
+  --spacing-edge: 16px;
+  --spacing-card: 12px;
+
+  /* Radii - scaled down */
+  --radius-card: 16px;
+  --radius-button: 12px;
+  --radius-pill: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-text);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mobile viewport wrapper - iOS proportions (390 x 844 = iPhone 14/15 ratio) */
+.mobile-viewport {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  height: 100dvh;
+  margin: 0 auto;
+  background: var(--color-cream);
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Desktop preview mode - maintains iOS aspect ratio */
+@media (min-width: 768px) {
+  .mobile-viewport {
+    /* iPhone 14/15 dimensions: 390 x 844 (aspect ratio ~1:2.164) */
+    width: 390px;
+    height: min(844px, calc(100vh - 60px));
+    /* Scale width proportionally if height is constrained */
+    max-width: calc((100vh - 60px) / 2.164);
+    aspect-ratio: 390 / 844;
+    border-radius: 44px;
+    box-shadow:
+      0 0 0 12px #1A1A1A,
+      0 0 0 14px #333,
+      0 25px 50px -12px rgba(0, 0, 0, 0.5);
+    overflow-y: auto;
+    overflow-x: hidden;
+    margin: 30px auto;
+    position: relative;
+  }
+
+  body {
+    background: linear-gradient(135deg, #2D2D2D 0%, #1A1A1A 100%);
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+/* Typography */
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Elegant script headings - scaled down */
+.heading-script {
+  font-family: var(--font-script);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--color-terracotta);
+}
+
+.heading-script-lg {
+  font-family: var(--font-script);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.5rem;
+  color: var(--color-terracotta);
+}
+
+.heading-script-xl {
+  font-family: var(--font-script);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.75rem;
+  color: var(--color-white);
+  text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+
+/* Button styles - scaled down */
+.btn-primary {
+  background-color: var(--color-terracotta);
+  color: white;
+  font-weight: 600;
+  font-size: 0.813rem;
+  padding: 12px 18px;
+  border-radius: var(--radius-button);
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-terracotta-dark);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--color-terracotta);
+  font-weight: 600;
+  font-size: 0.813rem;
+  padding: 12px 18px;
+  border-radius: var(--radius-button);
+  border: 2px solid var(--color-terracotta);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-terracotta);
+  color: white;
+}
+
+/* Card styles - scaled down */
+.card-warm {
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.06);
+}
+
+/* Image overlay card */
+.card-image {
+  position: relative;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--color-cream-dark) 0%, #E8DFD3 100%);
+}
+
+.card-image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.5));
+}
+
+/* Progress bar - scaled down */
+.progress-bar {
+  height: 6px;
+  background: var(--color-cream-dark);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--color-terracotta);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-terracotta-light);
+  border-radius: 4px;
+}
+
+/* Hide scrollbar for horizontal scrolling sections */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Tab bar styles - FIXED positioning */
+.tab-bar {
+  flex-shrink: 0;
+  background: rgba(251, 248, 244, 0.98);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(212, 149, 106, 0.15);
+  z-index: 50;
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+/* Hero image section - scaled down */
+.hero-image {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  background: linear-gradient(135deg, var(--color-cream-dark) 0%, #E8DFD3 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-image::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.3) 100%);
+}
+
+/* Habit checkbox - scaled down */
+.habit-checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-radius: var(--radius-button);
+  font-size: 0.813rem;
+  transition: all 0.2s ease;
+}
+
+.habit-checkbox.checked {
+  background-color: var(--color-terracotta);
+  color: white;
+}
+
+.habit-checkbox.unchecked {
+  background-color: transparent;
+  border: 2px solid var(--color-terracotta);
+  color: var(--color-terracotta);
+}
+
+/* Macro display */
+.macro-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.macro-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.macro-value {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--color-text);
+}
+
+.macro-label {
+  font-size: 0.625rem;
+  color: var(--color-text-light);
+}
+
+/* Tab toggle - scaled down */
+.tab-toggle {
+  display: flex;
+  background: var(--color-cream-dark);
+  border-radius: var(--radius-button);
+  padding: 3px;
+}
+
+.tab-toggle-item {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-align: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.tab-toggle-item.active {
+  background: var(--color-terracotta);
+  color: white;
+}
+
+.tab-toggle-item:not(.active) {
+  color: var(--color-terracotta);
+}
+
+/* Weight tracking chart placeholder - scaled down */
+.chart-placeholder {
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  padding: 16px;
+  min-height: 120px;
+}
+
+/* Day buttons for workout phases - scaled down */
+.day-button {
+  width: 100%;
+  padding: 14px 18px;
+  background: var(--color-terracotta);
+  color: white;
+  font-family: var(--font-script);
+  font-style: italic;
+  font-size: 1rem;
+  border-radius: var(--radius-button);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.day-button:hover {
+  background: var(--color-terracotta-dark);
+  transform: translateY(-2px);
+}
+
+.day-button:active {
+  transform: scale(0.98);
+}
+
+/* Exercise card - scaled down */
+.exercise-card {
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  padding: 16px;
+  border-bottom: 3px solid var(--color-terracotta);
+}
+
+/* Progress ring with terracotta color */
+.progress-ring-terracotta {
+  transform: rotate(-90deg);
+}
+
+/* Safe area padding */
+.safe-bottom {
+  padding-bottom: max(20px, env(safe-area-inset-bottom));
+}
+
+.safe-top {
+  padding-top: max(20px, env(safe-area-inset-top));
+}
+
+/* Admin specific styles - full width, no mobile viewport restrictions */
+.admin-layout {
+  background: #F8F9FA !important;
+  min-height: 100vh;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  margin: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  aspect-ratio: auto !important;
+  overflow: visible !important;
+}
+
+.admin-sidebar {
+  background: #1A1A1A;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Override body styles for admin - works on all screen sizes */
+body:has(.admin-layout) {
+  background: #F8F9FA !important;
+  padding: 0 !important;
+  display: block !important;
+  min-height: 100vh;
+}
+
+@media (min-width: 768px) {
+  body:has(.admin-layout) {
+    background: #F8F9FA !important;
+    padding: 0 !important;
+    display: block !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+  }
+}
+
+/* Input focus states */
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: var(--color-terracotta);
+}
+
+/* Image placeholder */
+.img-placeholder {
+  background: linear-gradient(135deg, var(--color-cream-dark) 0%, #E8DFD3 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-light);
+}
+
+/* Divider line */
+.divider {
+  height: 2px;
+  background: var(--color-terracotta);
+  border-radius: 1px;
+}
+
+/* Page indicator dots - scaled down */
+.page-dots {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.page-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-cream-dark);
+  transition: all 0.2s ease;
+}
+
+.page-dot.active {
+  background: var(--color-terracotta);
+  width: 18px;
+  border-radius: 3px;
+}

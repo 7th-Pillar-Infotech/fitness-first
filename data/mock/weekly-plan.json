@@ -1,0 +1,132 @@
+{
+  "planId": "week-1",
+  "weekNumber": 1,
+  "days": [
+    {
+      "dayIndex": 0,
+      "dayName": "Monday",
+      "meals": {
+        "breakfast": "recipe-2",
+        "lunch": "recipe-1",
+        "dinner": "recipe-3"
+      },
+      "workout": "workout-1"
+    },
+    {
+      "dayIndex": 1,
+      "dayName": "Tuesday",
+      "meals": {
+        "breakfast": "recipe-4",
+        "lunch": "recipe-7",
+        "dinner": "recipe-5"
+      },
+      "workout": "workout-2"
+    },
+    {
+      "dayIndex": 2,
+      "dayName": "Wednesday",
+      "meals": {
+        "breakfast": "recipe-6",
+        "lunch": "recipe-10",
+        "dinner": "recipe-8"
+      },
+      "workout": "workout-3"
+    },
+    {
+      "dayIndex": 3,
+      "dayName": "Thursday",
+      "meals": {
+        "breakfast": "recipe-9",
+        "lunch": "recipe-1",
+        "dinner": "recipe-11"
+      },
+      "workout": "workout-5"
+    },
+    {
+      "dayIndex": 4,
+      "dayName": "Friday",
+      "meals": {
+        "breakfast": "recipe-2",
+        "lunch": "recipe-7",
+        "dinner": "recipe-3"
+      },
+      "workout": "workout-4"
+    },
+    {
+      "dayIndex": 5,
+      "dayName": "Saturday",
+      "meals": {
+        "breakfast": "recipe-12",
+        "lunch": "recipe-10",
+        "dinner": "recipe-5"
+      },
+      "workout": "workout-6"
+    },
+    {
+      "dayIndex": 6,
+      "dayName": "Sunday",
+      "meals": {
+        "breakfast": "recipe-4",
+        "lunch": "recipe-1",
+        "dinner": "recipe-8"
+      },
+      "workout": "workout-7"
+    }
+  ],
+  "groceryList": {
+    "produce": [
+      { "id": "g-1", "item": "Cherry tomatoes", "amount": "2 cups" },
+      { "id": "g-2", "item": "Cucumber", "amount": "3 medium" },
+      { "id": "g-3", "item": "Red onion", "amount": "2" },
+      { "id": "g-4", "item": "Lemons", "amount": "6" },
+      { "id": "g-5", "item": "Fresh parsley", "amount": "1 bunch" },
+      { "id": "g-6", "item": "Asparagus", "amount": "2 bunches" },
+      { "id": "g-7", "item": "Garlic", "amount": "2 heads" },
+      { "id": "g-8", "item": "Fresh dill", "amount": "1 bunch" },
+      { "id": "g-9", "item": "Baby spinach", "amount": "6 oz bag" },
+      { "id": "g-10", "item": "Avocados", "amount": "4" },
+      { "id": "g-11", "item": "Bananas", "amount": "4" },
+      { "id": "g-12", "item": "Mixed berries", "amount": "2 pints" },
+      { "id": "g-13", "item": "Bell peppers", "amount": "6" },
+      { "id": "g-14", "item": "Broccoli", "amount": "2 heads" },
+      { "id": "g-15", "item": "Carrots", "amount": "6" },
+      { "id": "g-16", "item": "Ginger", "amount": "1 piece" },
+      { "id": "g-17", "item": "Butter lettuce", "amount": "2 heads" },
+      { "id": "g-18", "item": "Limes", "amount": "3" },
+      { "id": "g-19", "item": "Sweet potatoes", "amount": "3 large" },
+      { "id": "g-20", "item": "Kale", "amount": "1 bunch" }
+    ],
+    "protein": [
+      { "id": "g-21", "item": "Salmon fillets", "amount": "18 oz" },
+      { "id": "g-22", "item": "Chicken breast", "amount": "2 lbs" },
+      { "id": "g-23", "item": "Ground turkey", "amount": "1 lb" },
+      { "id": "g-24", "item": "Eggs", "amount": "1 dozen" }
+    ],
+    "dairy": [
+      { "id": "g-25", "item": "Greek yogurt", "amount": "32 oz" },
+      { "id": "g-26", "item": "Feta cheese", "amount": "8 oz" },
+      { "id": "g-27", "item": "Butter", "amount": "1 stick" },
+      { "id": "g-28", "item": "Almond milk", "amount": "1/2 gallon" }
+    ],
+    "pantry": [
+      { "id": "g-29", "item": "Quinoa", "amount": "2 cups" },
+      { "id": "g-30", "item": "Chickpeas", "amount": "3 cans" },
+      { "id": "g-31", "item": "Rolled oats", "amount": "2 cups" },
+      { "id": "g-32", "item": "Chia seeds", "amount": "1/4 cup" },
+      { "id": "g-33", "item": "Protein powder", "amount": "1 container" },
+      { "id": "g-34", "item": "Honey", "amount": "1 jar" },
+      { "id": "g-35", "item": "Almond butter", "amount": "1 jar" },
+      { "id": "g-36", "item": "Olive oil", "amount": "1 bottle" },
+      { "id": "g-37", "item": "Peanut butter", "amount": "1 jar" },
+      { "id": "g-38", "item": "Soy sauce", "amount": "1 bottle" },
+      { "id": "g-39", "item": "Rice vinegar", "amount": "1 bottle" },
+      { "id": "g-40", "item": "Sesame oil", "amount": "1 bottle" },
+      { "id": "g-41", "item": "Tahini", "amount": "1 jar" },
+      { "id": "g-42", "item": "Black beans", "amount": "2 cans" },
+      { "id": "g-43", "item": "Taco seasoning", "amount": "1 packet" },
+      { "id": "g-44", "item": "Salsa", "amount": "1 jar" },
+      { "id": "g-45", "item": "Soba noodles", "amount": "8 oz" },
+      { "id": "g-46", "item": "Sourdough bread", "amount": "1 loaf" }
+    ]
+  }
+}

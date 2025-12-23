@@ -1,0 +1,141 @@
+[
+  {
+    "id": "workout-1",
+    "name": "Full Body Burn",
+    "description": "High-intensity total body workout to torch calories and build strength",
+    "duration": 35,
+    "difficulty": "medium",
+    "location": "both",
+    "equipment": ["dumbbells"],
+    "category": "strength",
+    "tier": "free",
+    "exercises": [
+      { "name": "Jumping Jacks", "sets": 1, "reps": "60 seconds", "rest": "30s" },
+      { "name": "Goblet Squats", "sets": 3, "reps": "12", "rest": "45s" },
+      { "name": "Push-ups", "sets": 3, "reps": "12", "rest": "45s" },
+      { "name": "Dumbbell Rows", "sets": 3, "reps": "10 each side", "rest": "45s" },
+      { "name": "Reverse Lunges", "sets": 3, "reps": "10 each leg", "rest": "45s" },
+      { "name": "Plank Hold", "sets": 3, "reps": "45 seconds", "rest": "30s" },
+      { "name": "Mountain Climbers", "sets": 3, "reps": "30 seconds", "rest": "30s" }
+    ]
+  },
+  {
+    "id": "workout-2",
+    "name": "Core Crusher",
+    "description": "Targeted ab workout for a stronger, more defined midsection",
+    "duration": 25,
+    "difficulty": "medium",
+    "location": "home",
+    "equipment": [],
+    "category": "core",
+    "tier": "free",
+    "exercises": [
+      { "name": "Dead Bug", "sets": 3, "reps": "12 each side", "rest": "30s" },
+      { "name": "Bicycle Crunches", "sets": 3, "reps": "20", "rest": "30s" },
+      { "name": "Plank", "sets": 3, "reps": "45 seconds", "rest": "30s" },
+      { "name": "Russian Twists", "sets": 3, "reps": "20", "rest": "30s" },
+      { "name": "Leg Raises", "sets": 3, "reps": "15", "rest": "30s" },
+      { "name": "Side Plank", "sets": 2, "reps": "30 seconds each side", "rest": "30s" }
+    ]
+  },
+  {
+    "id": "workout-3",
+    "name": "HIIT Express",
+    "description": "Quick and effective high-intensity intervals for maximum calorie burn",
+    "duration": 20,
+    "difficulty": "hard",
+    "location": "home",
+    "equipment": [],
+    "category": "cardio",
+    "tier": "free",
+    "exercises": [
+      { "name": "High Knees", "sets": 4, "reps": "30 seconds", "rest": "15s" },
+      { "name": "Burpees", "sets": 4, "reps": "10", "rest": "20s" },
+      { "name": "Jump Squats", "sets": 4, "reps": "15", "rest": "15s" },
+      { "name": "Push-up to Shoulder Tap", "sets": 4, "reps": "10", "rest": "20s" },
+      { "name": "Skater Jumps", "sets": 4, "reps": "20", "rest": "15s" }
+    ]
+  },
+  {
+    "id": "workout-4",
+    "name": "Upper Body Power",
+    "description": "Build a strong upper body with this comprehensive strength session",
+    "duration": 40,
+    "difficulty": "medium",
+    "location": "gym",
+    "equipment": ["dumbbells", "bench"],
+    "category": "strength",
+    "tier": "premium",
+    "exercises": [
+      { "name": "Dumbbell Bench Press", "sets": 4, "reps": "10", "rest": "60s" },
+      { "name": "Bent-Over Rows", "sets": 4, "reps": "10", "rest": "60s" },
+      { "name": "Overhead Press", "sets": 3, "reps": "10", "rest": "60s" },
+      { "name": "Lat Pulldowns", "sets": 3, "reps": "12", "rest": "60s" },
+      { "name": "Bicep Curls", "sets": 3, "reps": "12", "rest": "45s" },
+      { "name": "Tricep Dips", "sets": 3, "reps": "12", "rest": "45s" },
+      { "name": "Face Pulls", "sets": 3, "reps": "15", "rest": "45s" }
+    ]
+  },
+  {
+    "id": "workout-5",
+    "name": "Lower Body Sculpt",
+    "description": "Shape and strengthen your legs and glutes with targeted exercises",
+    "duration": 40,
+    "difficulty": "medium",
+    "location": "both",
+    "equipment": ["dumbbells", "bands"],
+    "category": "strength",
+    "tier": "free",
+    "exercises": [
+      { "name": "Glute Bridges", "sets": 3, "reps": "15", "rest": "45s" },
+      { "name": "Goblet Squats", "sets": 4, "reps": "12", "rest": "60s" },
+      { "name": "Romanian Deadlifts", "sets": 4, "reps": "10", "rest": "60s" },
+      { "name": "Walking Lunges", "sets": 3, "reps": "12 each leg", "rest": "45s" },
+      { "name": "Banded Clamshells", "sets": 3, "reps": "15 each side", "rest": "30s" },
+      { "name": "Calf Raises", "sets": 3, "reps": "20", "rest": "30s" },
+      { "name": "Wall Sit", "sets": 2, "reps": "45 seconds", "rest": "30s" }
+    ]
+  },
+  {
+    "id": "workout-6",
+    "name": "Yoga Flow",
+    "description": "Restore and stretch with this calming yoga sequence",
+    "duration": 30,
+    "difficulty": "easy",
+    "location": "home",
+    "equipment": [],
+    "category": "recovery",
+    "tier": "free",
+    "exercises": [
+      { "name": "Cat-Cow Stretch", "sets": 1, "reps": "10 breaths", "rest": "none" },
+      { "name": "Downward Dog", "sets": 1, "reps": "5 breaths", "rest": "none" },
+      { "name": "Warrior I", "sets": 1, "reps": "5 breaths each side", "rest": "none" },
+      { "name": "Warrior II", "sets": 1, "reps": "5 breaths each side", "rest": "none" },
+      { "name": "Triangle Pose", "sets": 1, "reps": "5 breaths each side", "rest": "none" },
+      { "name": "Pigeon Pose", "sets": 1, "reps": "8 breaths each side", "rest": "none" },
+      { "name": "Seated Forward Fold", "sets": 1, "reps": "10 breaths", "rest": "none" },
+      { "name": "Savasana", "sets": 1, "reps": "3 minutes", "rest": "none" }
+    ]
+  },
+  {
+    "id": "workout-7",
+    "name": "Active Recovery",
+    "description": "Light movement and stretching to promote recovery",
+    "duration": 25,
+    "difficulty": "easy",
+    "location": "home",
+    "equipment": [],
+    "category": "recovery",
+    "tier": "free",
+    "exercises": [
+      { "name": "Light Walking", "sets": 1, "reps": "5 minutes", "rest": "none" },
+      { "name": "Neck Rolls", "sets": 1, "reps": "10 each direction", "rest": "none" },
+      { "name": "Shoulder Circles", "sets": 1, "reps": "10 each direction", "rest": "none" },
+      { "name": "Hip Circles", "sets": 1, "reps": "10 each direction", "rest": "none" },
+      { "name": "Quad Stretch", "sets": 1, "reps": "30 seconds each leg", "rest": "none" },
+      { "name": "Hamstring Stretch", "sets": 1, "reps": "30 seconds each leg", "rest": "none" },
+      { "name": "Child's Pose", "sets": 1, "reps": "60 seconds", "rest": "none" },
+      { "name": "Foam Rolling", "sets": 1, "reps": "5 minutes", "rest": "none" }
+    ]
+  }
+]
