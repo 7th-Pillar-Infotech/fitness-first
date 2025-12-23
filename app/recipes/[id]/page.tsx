@@ -97,7 +97,7 @@ export default function RecipeDetailPage() {
               {totalTime} min
             </span>
             <span>•</span>
-            <span>{recipe.servings} servings</span>
+            <span>2 servings</span>
           </div>
 
           {/* Macros Grid */}
